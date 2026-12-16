@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ClinicFlowLite.vcxproj" />
+  <Project Path="ClinicFlowLite.vcxproj" Id="4f14c3e1-2e41-4578-ba10-e2178d6b6a35" />
 </Solution>
