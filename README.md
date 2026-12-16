@@ -159,4 +159,4 @@ Ideas for future versions: save and load patients from a file, add a priority (u
 **Eromosele Ekhomu**, Software Engineering Technician, Conestoga College
 GitHub: [Eromosele-Ekhomu](https://github.com/Eromosele-Ekhomu)
 
-Built for SENG1050 – Data Structures, with AI assistance used as a learning and coding aid (permitted by the course).
+
